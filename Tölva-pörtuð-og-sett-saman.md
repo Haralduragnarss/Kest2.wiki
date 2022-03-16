@@ -1,6 +1,11 @@
-Partar: 
+Í þessi fyrsta verkefnið í þessum áfanga var markmiðið að taka í sundur og setja saman tölvu. Þetta hafði ég aldrei á minni lífsævi gert en hef alltaf langað. Það kom mér á óvart hvað hlutirnir inni í turnininum sem láta tölvuna ganga voru fáir. Ég hef alltaf ímyndað mér að þetta væri mjög flókið fyrirbæri að setja saman en raunin varð í raun og veru önnur. 
 
+Hér fyrir neðan er listi af öllum hlutum sem voru í tölvunni: 
+
+### Turninn
 Turninn er af gerðinni Cooler Master.
+
+### Móðurborðið
 Móðurboardið er af gerðinni ASRock PCI Express 3.0
 CPU-ið eða Central processing unit er af gerðinni Intel i3-4160 SR1PK 3.60GHZ. Þetta CPU var framleitt í Víetnam. Minnis hraðinn er 25.6GB/s og er hámarks minnið 32GB. Minnið er tveggja rása.
 
