@@ -1,1 +1,0 @@
-Hér kemur fram allt varðandi verkefni 1 í kest2 þar sem taka á tölvu í sundur og skoða.
