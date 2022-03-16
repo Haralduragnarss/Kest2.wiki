@@ -1,5 +1,6 @@
 Í þessi fyrsta verkefnið í þessum áfanga var markmiðið að taka í sundur og setja saman tölvu. Þetta hafði ég aldrei á minni lífsævi gert en hef alltaf langað. Það kom mér á óvart hvað hlutirnir inni í turnininum sem láta tölvuna ganga voru fáir. Ég hef alltaf ímyndað mér að þetta væri mjög flókið fyrirbæri að setja saman en raunin varð í raun og veru önnur. 
 
+
 Hér fyrir neðan er listi af öllum hlutum sem voru í tölvunni: 
 
 ### Turninn
