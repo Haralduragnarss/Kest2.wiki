@@ -28,3 +28,8 @@ Orkugjafinn(power supply) er af gerðinni POWER. Módelið er LC420H-12. Þetta 
 ### Harðidiskurinn
 Harðidiskurinn er af gerðinni Silicon Power. Módelið er SATA III SSD V70. Diskurinn er 60GB og er framleiddur í Taiwan.
 
+
+## Niðurstaða
+
+Þetta heppnaðist á endanum þrátt fyrir smá leiðindi þegar koma að tengingunni. Mynd kom á skjáinn og vifturnar fóru af stað þannig allt virkaði fínt í lokin. 
+Þetta var virkilega skemmtilegt verkefni.
